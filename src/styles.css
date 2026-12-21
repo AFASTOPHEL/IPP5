@@ -1,0 +1,5 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+.list-group-item {
+    cursor: pointer;
+}
